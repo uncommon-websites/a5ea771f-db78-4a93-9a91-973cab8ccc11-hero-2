@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Hero Section</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Instrument Serif"', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'company-primary': '#0d9488',
+                        'company-grey': '#475569',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-text-shadow {
+            text-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-[#475569] bg-white">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 py-5 lg:px-10 bg-transparent">
+        <!-- Logo -->
+        <div class="flex-shrink-0">
+            <a href="#" class="text-3xl font-serif tracking-tight text-[#0d9488] relative">
+                Company<span class="absolute top-0 -right-3 text-[10px] font-sans font-normal text-[#475569]">TM</span>
+            </a>
+        </div>
+
+        <!-- Center Menu (Desktop) -->
+        <div class="hidden lg:flex items-center gap-8">
+            <div class="group relative flex items-center gap-1 cursor-pointer">
+                <span class="text-[14px] font-medium text-[#475569]">Design Systems</span>
+                <svg class="w-3 h-3 text-[#475569]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            </div>
+            <div class="group relative flex items-center gap-1 cursor-pointer">
+                <span class="text-[14px] font-medium text-[#475569]">Optimization</span>
+                <svg class="w-3 h-3 text-[#475569]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            </div>
+            <div class="group relative flex items-center gap-1 cursor-pointer">
+                <span class="text-[14px] font-medium text-[#475569]">Healthcare</span>
+                <svg class="w-3 h-3 text-[#475569]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            </div>
+            <div class="group relative flex items-center gap-1 cursor-pointer">
+                <span class="text-[14px] font-medium text-[#475569]">Portfolio Builder</span>
+                <svg class="w-3 h-3 text-[#475569]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            </div>
+            <a href="#" class="text-[14px] font-medium text-[#475569]">Case Studies</a>
+            <a href="#" class="text-[14px] font-medium text-[#475569]">Pricing</a>
+        </div>
+
+        <!-- Right Menu -->
+        <div class="flex items-center gap-6">
+            <a href="#" class="hidden md:block text-[14px] font-medium text-[#475569]">Methodology</a>
+            <a href="#" class="hidden md:block text-[14px] font-medium text-[#475569]">Careers</a>
+            <a href="#" class="bg-[#0d9488] text-white text-[14px] font-medium px-5 py-2.5 rounded-full hover:opacity-90 transition-colors">
+                Book a Demo
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <main class="relative w-full h-screen min-h-[800px] flex flex-col items-center justify-start overflow-hidden bg-[#e6e6e4]">
+        
+        <!-- Background Image Placeholder -->
+        <img src="https://placehold.co/1920x1080/e6e6e4/a3a3a3?text=Scandinavian+Design+Workspace" 
+             alt="Healthcare Interface Design" 
+             class="absolute inset-0 w-full h-full object-cover z-0">
+
+        <!-- Content Overlay -->
+        <div class="relative z-10 flex flex-col items-center w-full h-full pt-32 md:pt-28">
+            
+            <!-- Headline -->
+            <h1 class="text-6xl md:text-[5.5rem] lg:text-[6.5rem] leading-[0.9] font-serif text-center text-[#475569] tracking-tight mb-8 hero-text-shadow">
+                High-performance <br>
+                <span class="text-[#0d9488]">healthcare interfaces</span>
+            </h1>
+            
+            <p class="text-lg md:text-xl text-[#475569] max-w-2xl text-center px-6 mt-4 font-medium">
+                Company transforms user experiences through research-driven design systems and Scandinavian expertise.
+            </p>
+
+            <!-- Spacer -->
+            <div class="flex-grow"></div>
+
+            <!-- Floating CTA Button -->
+            <div class="mb-24 md:mb-32 lg:mb-40">
+                <a href="#" class="inline-flex items-center justify-center bg-[#0d9488] text-white text-[15px] font-medium px-8 py-4 rounded-full shadow-lg hover:shadow-xl transition-shadow transform hover:-translate-y-0.5">
+                    Start Your Redesign
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Logos Section -->
+    <section class="bg-white py-10 border-b border-gray-100">
+        <div class="max-w-[1400px] mx-auto px-6">
+            <div class="flex flex-wrap justify-center md:justify-between items-center gap-8 md:gap-12 opacity-90">
+                <!-- Healthcare Partner 1 -->
+                <img src="https://placehold.co/120x35/white/475569?text=HEALTHCORE" alt="HealthCore" class="h-6 md:h-7 w-auto object-contain grayscale">
+                
+                <!-- Healthcare Partner 2 -->
+                <img src="https://placehold.co/100x35/white/475569?text=OSLO+MED" alt="Oslo Med" class="h-8 md:h-9 w-auto object-contain grayscale">
+                
+                <!-- Healthcare Partner 3 -->
+                <div class="flex items-center gap-2">
+                    <img src="https://placehold.co/30x30/0d9488/white?text=C" alt="Company Icon" class="h-6 w-auto rounded">
+                    <img src="https://placehold.co/100x30/white/475569?text=CAREFLOW" alt="CareFlow" class="h-5 w-auto object-contain grayscale">
+                </div>
+
+                <!-- Healthcare Partner 4 -->
+                <img src="https://placehold.co/100x40/white/475569?text=NORDIC+UI" alt="Nordic UI" class="h-7 md:h-8 w-auto object-contain grayscale">
+                
+                <!-- Healthcare Partner 5 -->
+                <img src="https://placehold.co/120x35/white/475569?text=DRIBABBLE" alt="Dribbble Partners" class="h-5 md:h-6 w-auto object-contain grayscale">
+                
+                <!-- Healthcare Partner 6 -->
+                <img src="https://placehold.co/110x35/white/475569?text=SCANHEALTH" alt="ScanHealth" class="h-6 md:h-7 w-auto object-contain grayscale">
+                
+                <!-- Healthcare Partner 7 -->
+                <div class="flex items-center gap-2">
+                    <img src="https://placehold.co/30x30/475569/white?text=H" alt="Health Icon" class="h-6 w-auto rounded">
+                    <img src="https://placehold.co/80x30/white/475569?text=REDSIGN" alt="Redesign" class="h-6 w-auto object-contain grayscale">
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
